@@ -256,7 +256,7 @@ Developing a modular AI assistant designed to handle multiple tasks through spec
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
+  <a href="https://www.linkedin.com/in/tharun-kumar-reddy-sajjala-4aba702b6/">
     <img
       src="https://skillicons.dev/icons?i=linkedin"
       width="42"
