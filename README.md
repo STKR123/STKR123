@@ -1,20 +1,18 @@
 
 <h1 align="center">Hi 👋, I'm S. Tharun Kumar Reddy</h1>
 
-<h3 align="center">
-  Computer Science Engineering (AI & ML) Undergraduate | Python Developer | AI/ML Enthusiast
-</h3>
+<h3 align="center">Computer Science Engineering (AI & ML) Undergraduate | Python Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
   <img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO.jpeg" width="180" alt="Tharun Profile Photo"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Always+Learning+and+Improving" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Exploring+Generative+AI+%26+AI+Agents" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=STKR123&label=Profile%20Views&color=0A66C2&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=STKR123&label=Profile%20Views&color=0A66C2&style=flat" alt="Profile Views"/>
 </p>
 
 ---
@@ -29,14 +27,15 @@
 
 💡 Passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-🚀 Interested in developing intelligent applications that solve real-world problems.
+🚀 Interested in building intelligent applications that solve real-world problems.
 
-🌱 Currently exploring:
-- Machine Learning & Deep Learning
+🌱 Currently Exploring:
+- Machine Learning and Deep Learning
 - Generative AI and AI Agents
-- Python & Backend Development
-- React & Full Stack Development
-- APIs, Databases & Cloud Technologies
+- Python and Backend Development
+- React and Full Stack Development
+- APIs, Databases and Cloud Technologies
+- Retrieval-Augmented Generation (RAG)
 
 🎯 Career Goals:
 - Become a skilled Software Engineer.
@@ -51,38 +50,47 @@
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c" />
+  <img src="https://skillicons.dev/icons?i=python,c" alt="Programming Languages"/>
 </p>
 
 ### Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,flask" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flask" alt="Web Development"/>
 </p>
 
 ### AI, ML & Data Science
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and Machine Learning"/>
 </p>
 
 **Libraries & Technologies:**
 - NumPy
 - Pandas
 - Scikit-learn
-- TensorFlow & Keras
+- TensorFlow and Keras
 - Generative AI APIs
+- Machine Learning Algorithms
 
 ### Database & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi" />
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi" alt="Database and Backend"/>
 </p>
+
+**Technologies:**
+- MySQL
+- MongoDB
+- Supabase
+- REST APIs
+- Flask
+- FastAPI
 
 ### Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
 </p>
 
 ---
@@ -90,14 +98,17 @@
 ## 💼 Internship Experience
 
 ### IBM SkillsBuild – Machine Learning Virtual Internship
+
 **June 2025 – July 2025**
 
-- Worked on Machine Learning concepts and model development.
+- Explored Machine Learning concepts and model development.
 - Performed data preprocessing and feature engineering.
 - Explored Linear Regression and Random Forest algorithms.
-- Developed ML applications using Python and Scikit-learn.
+- Worked with Python, Pandas and Scikit-learn.
+- Developed ML applications and explored model evaluation techniques.
 
 ### InternPe – AI/ML Virtual Internship
+
 **May 2025 – June 2025**
 
 - Explored Artificial Intelligence and Machine Learning concepts.
@@ -110,29 +121,38 @@
 
 ### ❤️ HeartCare – AI-Based Heart Disease Prediction System
 
-- Developed a Machine Learning-based heart disease prediction application.
-- Implemented a Random Forest Classifier.
-- Built the web application using Python and Flask.
-- Integrated Supabase for authentication and prediction history.
-- Integrated Google Gemini API for AI-generated health insights.
-- Used Pandas, NumPy and Scikit-learn for data processing and model development.
+An AI-powered web application designed to predict heart disease risk using Machine Learning.
 
-**Technologies:** Python, Flask, Machine Learning, Random Forest, Supabase, Gemini API.
+**Key Features:**
+- Developed a heart disease prediction model using Random Forest Classifier.
+- Built a web application using Python and Flask.
+- Integrated Supabase for user authentication and prediction history.
+- Integrated Google Gemini API to generate AI-powered health insights.
+- Used Pandas, NumPy and Scikit-learn for data preprocessing and model development.
+
+**Technologies:** Python, Flask, Machine Learning, Random Forest, Supabase, Gemini API, Pandas, NumPy.
 
 ### 🤖 Master AI – Multi-Agent AI Assistant
-<em>Currently in development</em>
 
-- Building a modular AI assistant with multiple specialized agents.
+<em>Currently in Development</em>
+
+Building a modular AI assistant designed to perform multiple tasks using specialized AI agents.
+
+**Key Features:**
+- Developing a multi-agent architecture with specialized agents.
 - Exploring multiple LLM providers and AI-powered workflows.
-- Developing research, coding, document and website-building capabilities.
+- Building research, coding and document-processing capabilities.
+- Exploring automated PPT and website generation.
 - Working towards a provider-independent AI architecture.
+- Integrating Retrieval-Augmented Generation (RAG).
 
-**Technologies:** Python, FastAPI, LLM APIs, LangChain, RAG.
+**Technologies:** Python, FastAPI, LLM APIs, LangChain, RAG, AI Agents.
 
-
+---
 
 ## 📜 Certifications & Learning
 
+- IBM SkillsBuild – Machine Learning Virtual Internship.
 - InternPe – AI/ML Virtual Internship.
 - FreeAcademy.ai – Prompt Engineering.
 
@@ -141,12 +161,12 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=STKR123&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=STKR123&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=STKR123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=STKR123&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STKR123&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STKR123&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
@@ -154,7 +174,7 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=STKR123&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=STKR123&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 </p>
 
 ---
@@ -163,13 +183,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://github.com/STKR123">
-    <img src="https://skillicons.dev/icons?i=github" />
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://sumanthai.netlify.app/">
     🌐 Portfolio
   </a>
@@ -179,8 +199,8 @@
 
 ## 💻 Coding Profiles
 
-- 🐙 GitHub: [STKR123](https://github.com/STKR123)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/)
+- 🐙 **GitHub:** [STKR123](https://github.com/STKR123)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/)
 
 ---
 
