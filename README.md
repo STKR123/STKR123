@@ -1,295 +1,226 @@
 
-<!-- ================= PROFILE HEADER ================= -->
-
 <h1 align="center">Hi 👋, I'm S. Tharun Kumar Reddy</h1>
 
-<h3 align="center">
-  AI & ML Undergraduate | Python Developer | AI Enthusiast
-</h3>
+<h3 align="center">Computer Science Engineering (AI & ML) Undergraduate | Python Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/STKR123/Tharun99/main/PHOTO.jpeg" width="155" alt="Tharun Profile Photo"/>
+  <img src="https://raw.githubusercontent.com/STKR123/Tharun99/main/PHOTO.jpeg" width="180" alt="Tharun Profile Photo"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=21&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Python+Developer;Machine+Learning+Explorer;Building+Real-World+AI+Projects;Exploring+Generative+AI+%26+AI+Agents" alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Exploring+Generative+AI+%26+AI+Agents" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/STKR123">
-    <img src="https://komarev.com/ghpvc/?username=STKR123&label=PROFILE+VIEWS&color=39D353&style=for-the-badge" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/STKR123?tab=followers">
-    <img src="https://img.shields.io/github/followers/STKR123?label=Followers&style=for-the-badge&color=39D353" alt="Followers"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=STKR123&label=PROFILE%20VIEWS&color=39d353&style=flat-square" alt="Profile Views"/>
 </p>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## 👨‍💻 About Me
 
-<h2 align="center">👨‍💻 About Me</h2>
+🎓 Pursuing B.Tech in Computer Science Engineering (AI & ML).
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+🏫 Vignan's Institute of Information Technology, Visakhapatnam.
 
-### 🎓 Education
+📅 Expected Graduation: 2027.
 
-- B.Tech CSE (AI & ML)
-- Vignan's Institute of Information Technology
-- Visakhapatnam, Andhra Pradesh
-- Expected Graduation: 2027
+💡 Passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-### 💡 Interests
+🚀 Interested in building intelligent applications that solve real-world problems.
 
-- Artificial Intelligence
-- Machine Learning
-- Software Development
-- Generative AI
-- Full Stack Development
+🌱 Currently Exploring:
+- Machine Learning and Deep Learning
+- Generative AI and AI Agents
+- Python and Backend Development
+- React and Full Stack Development
+- APIs, Databases and Cloud Technologies
+- Retrieval-Augmented Generation (RAG)
 
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Currently Exploring
-
-- Deep Learning
-- AI Agents and LLMs
-- Python Backend Development
-- React Development
-- REST APIs
-- RAG and LangChain
-
-### 🎯 Career Goals
-
-- Become a skilled Software Engineer
-- Build intelligent applications
-- Contribute to Open Source
-- Solve real-world problems
-
-</td>
-</tr>
-</table>
+🎯 Career Goals:
+- Become a skilled Software Engineer.
+- Build innovative AI-powered applications.
+- Contribute to Open Source Projects.
+- Continuously improve my technical and problem-solving skills.
 
 ---
 
-<!-- ================= TECHNICAL SKILLS ================= -->
+## 🛠️ Technical Skills
 
-<h2 align="center">🛠️ Technical Skills</h2>
+### 💻 Programming Languages
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,c" alt="Programming Languages"/>
 </p>
 
-<h3 align="center">Web Development</h3>
-<p align="center">
+### 🌐 Web Development
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,flask" alt="Web Development"/>
 </p>
 
-<h3 align="center">AI, Machine Learning & Data Science</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and ML"/>
+### 🤖 AI, ML & Data Science
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and Machine Learning"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative_AI-39D353?style=flat-square&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+**Libraries & Technologies:**
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow and Keras
+- Generative AI APIs
+- Machine Learning Algorithms
+
+### 🗄️ Database & Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi" alt="Database and Backend"/>
 </p>
 
-<h3 align="center">Database & Backend</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,fastapi" alt="Database and Backend"/>
-</p>
+**Technologies:**
+- MySQL
+- MongoDB
+- Supabase
+- REST APIs
+- Flask
+- FastAPI
 
-<h3 align="center">Tools & Platforms</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools"/>
-</p>
+### ⚙️ Tools & Platforms
 
----
-
-<!-- ================= INTERNSHIPS ================= -->
-
-<h2 align="center">💼 Internship Experience</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>IBM SkillsBuild</h3>
-<b>Machine Learning Virtual Internship</b>
-
-<sub>June 2025 – July 2025</sub>
-
-- Machine Learning model development.
-- Data preprocessing and feature engineering.
-- Linear Regression and Random Forest.
-- Python, Pandas and Scikit-learn.
-- Model development and evaluation.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>InternPe</h3>
-<b>AI/ML Virtual Internship</b>
-
-<sub>May 2025 – June 2025</sub>
-
-- Explored AI and ML concepts.
-- Worked on practical programming tasks.
-- Applied Machine Learning concepts.
-- Gained hands-on technical experience.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>❤️ HeartCare</h3>
-
-<b>AI-Based Heart Disease Prediction System</b>
-
-An intelligent web application that predicts heart disease risk using Machine Learning.
-
-**Features:**
-
-- Random Forest prediction model.
-- Flask-based web application.
-- Supabase authentication.
-- Prediction history.
-- Gemini AI health insights.
-
-**Tech Stack:**
-
-Python · Flask · Scikit-learn · Supabase · Gemini API
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🤖 Master AI</h3>
-
-<b>Multi-Agent AI Assistant</b>
-
-<sub>Currently in Development</sub>
-
-Building a modular AI assistant with specialized agents and multiple LLM providers.
-
-**Features:**
-
-- Multi-agent architecture.
-- Multiple LLM integrations.
-- AI research and coding agents.
-- Document processing.
-- PPT and website generation.
-- Retrieval-Augmented Generation.
-
-**Tech Stack:**
-
-Python · FastAPI · LLM APIs · LangChain · RAG
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= CERTIFICATIONS ================= -->
-
-<h2 align="center">📜 Certifications & Learning</h2>
-
-<p align="center">
-  🏅 IBM SkillsBuild – Machine Learning Virtual Internship
-  <br/><br/>
-  🏅 InternPe – AI/ML Virtual Internship
-  <br/><br/>
-  🏅 FreeAcademy.ai – Prompt Engineering
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
 </p>
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
+## 💼 Internship Experience
 
-<h2 align="center">📊 GitHub Statistics</h2>
+### IBM SkillsBuild – Machine Learning Virtual Internship
+
+**June 2025 – July 2025**
+
+- Explored Machine Learning concepts and model development.
+- Performed data preprocessing and feature engineering.
+- Explored Linear Regression and Random Forest algorithms.
+- Worked with Python, Pandas and Scikit-learn.
+- Developed ML applications and explored model evaluation techniques.
+
+### InternPe – AI/ML Virtual Internship
+
+**May 2025 – June 2025**
+
+- Explored Artificial Intelligence and Machine Learning concepts.
+- Worked on practical programming and ML tasks.
+- Gained experience in applying technical concepts to projects.
+
+---
+
+## 🚀 Featured Projects
+
+### ❤️ HeartCare – AI-Based Heart Disease Prediction System
+
+An AI-powered web application designed to predict heart disease risk using Machine Learning.
+
+**Key Features:**
+- Developed a heart disease prediction model using Random Forest Classifier.
+- Built a web application using Python and Flask.
+- Integrated Supabase for user authentication and prediction history.
+- Integrated Google Gemini API to generate AI-powered health insights.
+- Used Pandas, NumPy and Scikit-learn for data preprocessing and model development.
+
+**Technologies:** Python, Flask, Machine Learning, Random Forest, Supabase, Gemini API, Pandas, NumPy.
+
+### 🤖 Master AI – Multi-Agent AI Assistant
+
+<em>Currently in Development</em>
+
+Building a modular AI assistant designed to perform multiple tasks using specialized AI agents.
+
+**Key Features:**
+- Developing a multi-agent architecture with specialized agents.
+- Exploring multiple LLM providers and AI-powered workflows.
+- Building research, coding and document-processing capabilities.
+- Exploring automated PPT and website generation.
+- Working towards a provider-independent AI architecture.
+- Integrating Retrieval-Augmented Generation (RAG).
+
+**Technologies:** Python, FastAPI, LLM APIs, LangChain, RAG, AI Agents.
+
+---
+
+## 📜 Certifications & Learning
+
+- IBM SkillsBuild – Machine Learning Virtual Internship.
+- InternPe – AI/ML Virtual Internship.
+- FreeAcademy.ai – Prompt Engineering.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=STKR123&show_icons=true&theme=github_dark&hide_border=true&title_color=39D353&icon_color=39D353" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=STKR123&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub Streak"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=STKR123&show_icons=true&theme=github_dark&hide_border=true&title_color=39D353&icon_color=39D353" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=STKR123&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" alt="GitHub Streak"/>
 </p>
 
-<h3 align="center">💻 Most Used Languages</h3>
-
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=STKR123&layout=compact&theme=github_dark&hide_border=true&title_color=39D353" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STKR123&layout=compact&theme=github_dark&hide_border=true&title_color=39D353" alt="Most Used Languages"/>
 </p>
 
 ---
 
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h2 align="center">🟢 Contribution Activity</h2>
+## 🟢 Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/39d353/STKR123" alt="GitHub Contribution Graph" width="100%"/>
+  <img src="https://ghchart.rshah.org/39d353/STKR123" alt="Tharun's GitHub Contribution Graph" width="100%"/>
 </p>
 
 <p align="center">
-  <b>💚 Every contribution counts!</b>
+  <b>💚 Every contribution counts.</b>
   <br/>
-  <i>Keep coding. Keep building. Keep growing.</i>
+  <i>Keep coding. Keep building. Keep growing!</i>
 </p>
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
-<h2 align="center">🌐 Let's Connect</h2>
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/STKR123">
-    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://sumanthai.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-39D353?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
+    🌐 Portfolio
   </a>
-</p>
-
-<p align="center">
-  <b>📍 Visakhapatnam, Andhra Pradesh, India</b>
 </p>
 
 ---
 
-<!-- ================= DEVELOPER QUOTE ================= -->
+## 💻 Coding Profiles
 
-<h2 align="center">✨ Developer Mindset</h2>
+- 🐙 **GitHub:** [STKR123](https://github.com/STKR123)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/)
 
-<h3 align="center">
-  <i>"Code. Learn. Build. Innovate. Repeat."</i> 💚
-</h3>
+---
+
+## ✨ My Developer Quote
+
+<h3 align="center">"Code. Learn. Build. Innovate. Repeat." 💚</h3>
 
 <p align="center">
-  Thanks for visiting my GitHub profile!
+  ⭐ Thanks for visiting my GitHub profile!
   <br/>
   Let's connect and build something amazing together.
 </p>
+
+---
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:006D32,100:39D353&height=110&section=footer" width="100%" alt="Green Footer"/>
