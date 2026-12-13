@@ -174,9 +174,8 @@ Building a modular AI assistant designed to perform multiple tasks using special
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=STKR123&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://ghchart.rshah.org/0A66C2/STKR123" alt="Tharun's GitHub Contribution Graph" width="100%"/>
 </p>
-
 ---
 
 ## 🌐 Connect With Me
