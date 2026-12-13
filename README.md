@@ -1,6 +1,6 @@
 
 <!-- ====================================================== -->
-<!--                 PROFILE INTRODUCTION                   -->
+<!--                  PROFILE INTRODUCTION                  -->
 <!-- ====================================================== -->
 
 <h1 align="center">Hi 👋, I'm S. Tharun Kumar Reddy</h1>
@@ -11,16 +11,16 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/STKR123/Tharun99/main/PHOTO.jpeg"
+    src="https://raw.githubusercontent.com/STKR123/STKR123/main/PHOTO.jpeg"
     width="155"
-    alt="Tharun Kumar Reddy"
+    alt="S. Tharun Kumar Reddy"
   />
 </p>
 
 <p align="center">
   <img
     src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=21&pause=1000&color=39D353&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%26+Machine+Learning;Python+%26+Backend+Development;Building+Real-World+Applications;Exploring+Generative+AI+%26+AI+Agents;Turning+Ideas+Into+Technology"
-    alt="Typing SVG"
+    alt="Typing Animation"
   />
 </p>
 
@@ -72,19 +72,13 @@ I'm a Computer Science Engineering undergraduate specializing in Artificial Inte
 ### 💻 Programming Languages
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=python,c"
-    alt="Programming Languages"
-  />
+  <img src="https://skillicons.dev/icons?i=python,c" alt="Programming Languages"/>
 </p>
 
 ### 🤖 AI, Machine Learning & Data Science
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=tensorflow,sklearn"
-    alt="AI and Machine Learning"
-  />
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and Machine Learning"/>
 </p>
 
 - NumPy and Pandas
@@ -97,10 +91,7 @@ I'm a Computer Science Engineering undergraduate specializing in Artificial Inte
 ### 🌐 Web & Backend Development
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=html,css,js,react,flask,fastapi"
-    alt="Web Development"
-  />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flask,fastapi" alt="Web Development"/>
 </p>
 
 - Python Backend Development
@@ -111,10 +102,7 @@ I'm a Computer Science Engineering undergraduate specializing in Artificial Inte
 ### 🗄️ Databases
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase"
-    alt="Databases"
-  />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase" alt="Databases"/>
 </p>
 
 - MySQL
@@ -125,10 +113,7 @@ I'm a Computer Science Engineering undergraduate specializing in Artificial Inte
 ### ⚙️ Developer Tools
 
 <p>
-  <img
-    src="https://skillicons.dev/icons?i=git,github,vscode,postman"
-    alt="Developer Tools"
-  />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Developer Tools"/>
 </p>
 
 ---
@@ -256,7 +241,7 @@ Developing a modular AI assistant designed to handle multiple tasks through spec
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tharun-kumar-reddy-sajjala-4aba702b6/">
+  <a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
     <img
       src="https://skillicons.dev/icons?i=linkedin"
       width="42"
