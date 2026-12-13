@@ -1,14 +1,18 @@
 
+<!-- ====================================================== -->
+<!--                 THARUN'S GITHUB PROFILE                -->
+<!-- ====================================================== -->
+
 <h1 align="center">Hi 👋, I'm S. Tharun Kumar Reddy</h1>
 
 <h3 align="center">Computer Science Engineering (AI & ML) Undergraduate | Python Developer | AI/ML Enthusiast</h3>
 
 <p align="center">
-  <img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO.jpeg" width="180" alt="Tharun Profile Photo"/>
+  <img src="https://raw.githubusercontent.com/STKR123/Tharun99/main/PHOTO.jpeg" width="180" alt="Tharun Profile Photo"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Exploring+Generative+AI+%26+AI+Agents" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Exploring+Generative+AI+%26+AI+Agents" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -27,7 +31,7 @@
 
 💡 Passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-🚀 Interested in building intelligent applications that solve real-world problems.
+🚀 Interested in developing intelligent applications that solve real-world problems.
 
 🌱 Currently Exploring:
 - Machine Learning and Deep Learning
@@ -49,19 +53,19 @@
 
 ### 💻 Programming Languages
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,c" alt="Programming Languages"/>
 </p>
 
 ### 🌐 Web Development
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,flask" alt="Web Development"/>
 </p>
 
 ### 🤖 AI, ML & Data Science
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and Machine Learning"/>
 </p>
 
@@ -75,7 +79,7 @@
 
 ### 🗄️ Database & Backend
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi" alt="Database and Backend"/>
 </p>
 
@@ -89,7 +93,7 @@
 
 ### ⚙️ Tools & Platforms
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
 </p>
 
@@ -178,7 +182,9 @@ Building a modular AI assistant designed to perform multiple tasks using special
 </p>
 
 <p align="center">
-  <i>Every contribution counts. Keep coding, keep building, keep growing! 💚</i>
+  <b>💚 Every contribution counts.</b>
+  <br/>
+  <i>Keep coding. Keep building. Keep growing!</i>
 </p>
 
 ---
@@ -210,12 +216,16 @@ Building a modular AI assistant designed to perform multiple tasks using special
 
 ## ✨ My Developer Quote
 
-<p align="center">
-  <h3 align="center" style="color:#39D353;">"Code. Learn. Build. Innovate. Repeat."</h3>
-</p>
+<h3 align="center">"Code. Learn. Build. Innovate. Repeat." 💚</h3>
 
 <p align="center">
   ⭐ Thanks for visiting my GitHub profile!
   <br/>
   Let's connect and build something amazing together.
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:006D32,100:39D353&height=100&section=footer" width="100%" alt="Green Footer"/>
 </p>
